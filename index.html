@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quant Trader — la compétence qui teste vos stratégies</title>
+<style>
+  :root{--ink:#0E1116;--panel:#161B22;--line:#232B36;--txt:#E8ECF1;--mut:#98A2B3;--acc:#3DDC97;--warn:#FFB020}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+  .wrap{max-width:920px;margin:0 auto;padding:28px 22px 70px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-weight:800;font-size:19px;letter-spacing:.2px}
+  .brand span{color:var(--acc)}
+  .tag{font-size:11.5px;color:var(--mut);border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+  h1{font-size:clamp(32px,6vw,50px);line-height:1.03;letter-spacing:-1.4px;margin:52px 0 14px;font-weight:800}
+  h1 em{font-style:normal;color:var(--acc)}
+  .lede{font-size:clamp(16px,2.3vw,19px);color:#C4CCD8;max-width:620px;margin:0 0 26px}
+  .note{border-left:3px solid var(--warn);padding:10px 0 10px 14px;color:#D7DEE8;font-size:14.5px;max-width:640px}
+  section{margin-top:56px}
+  h2{font-size:12.5px;letter-spacing:2px;text-transform:uppercase;color:var(--acc);margin:0 0 16px;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+  .card.best{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+  .tier{font-size:12px;color:var(--mut);letter-spacing:1.4px;text-transform:uppercase}
+  .price{font-size:30px;font-weight:800;margin:8px 0 2px;letter-spacing:-.6px}
+  .price small{font-size:13px;font-weight:600;color:var(--mut);letter-spacing:0}
+  ul{margin:14px 0 20px;padding-left:18px;color:#C4CCD8;font-size:14.5px}
+  li{margin-bottom:7px}
+  .btn{margin-top:auto;display:block;text-align:center;text-decoration:none;padding:13px 16px;border-radius:11px;font-weight:700;font-size:14.5px;background:#222B37;color:var(--txt);border:1px solid var(--line)}
+  .btn.primary{background:var(--acc);color:#06231A;border-color:var(--acc)}
+  .btn:hover{filter:brightness(1.06)}
+  .steps{counter-reset:s;display:grid;gap:12px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px 16px;font-size:14.5px;color:#C4CCD8}
+  .step b{color:var(--txt)}
+  footer{margin-top:64px;border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">Quant <span>Trader</span></div>
+    <div class="tag">Compétence pour Claude</div>
+  </header>
+
+  <h1>Teste ta stratégie.<br>Elle survivra, <em>ou elle tombera</em>.</h1>
+  <p class="lede">Une compétence qui écrit la règle, découpe les données, intègre les frais réels, compare à l'achat-conservation et rend un verdict. Pas de signal, pas de promesse de gain.</p>
+
+  <div class="note">Elle ne prédit pas les marchés et ne garantit aucun rendement. Elle sert à valider ou à rejeter une idée avant d'y risquer un franc.</div>
+
+  <section>
+    <h2>Ce qu'elle fait</h2>
+    <div class="grid">
+      <div class="card"><b>Protocole honnête</b><ul><li>Découpage 60/20/20</li><li>Test final ouvert une seule fois</li><li>Rejeu des paramètres à ±20 %</li></ul></div>
+      <div class="card"><b>Coûts réels</b><ul><li>Commission, spread, slippage</li><li>Comparaison nette à la référence</li><li>Rejet si la marge disparaît</li></ul></div>
+      <div class="card"><b>Risque maîtrisé</b><ul><li>Taille de position calculée</li><li>0,5 % à 1 % par trade</li><li>Drawdown et durée de récupération</li></ul></div>
+      <div class="card"><b>Vigilance</b><ul><li>Grille anti-arnaque</li><li>Bot miraculeux, track record</li><li>Courtier non régulé</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Les trois formules</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="tier">Découverte</div>
+        <div class="price">0 F <small>· 30 jours</small></div>
+        <ul><li>Paquet complet</li><li>Quatre fiches de référence</li><li>Un poste</li><li>Aucune carte demandée</li></ul>
+        <a class="btn primary" href="Quant_Trader_Skill.zip">Télécharger</a>
+      </div>
+      <div class="card best">
+        <div class="tier">Premium</div>
+        <div class="price">4 900 F <small>· par an</small></div>
+        <ul><li>Tout Découverte</li><li>Mises à jour 12 mois</li><li>Usage professionnel</li><li>Assistance par courriel</li></ul>
+        <a class="btn" href="mailto:jtemake@gmail.com?subject=Quant%20Trader%20%E2%80%94%20formule%20Premium%20(1%20an)">Commander</a>
+      </div>
+      <div class="card">
+        <div class="tier">Pro à vie</div>
+        <div class="price">14 900 F <small>· une fois</small></div>
+        <ul><li>Tout Premium</li><li>Mises à jour incluses</li><li>5 postes</li><li>Aucun renouvellement</li></ul>
+        <a class="btn" href="mailto:jtemake@gmail.com?subject=Quant%20Trader%20%E2%80%94%20formule%20Pro%20%C3%A0%20vie">Commander</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Installation</h2>
+    <div class="steps">
+      <div class="step"><b>1.</b> Télécharge et décompresse l'archive.</div>
+      <div class="step"><b>2.</b> Ajoute le dossier dans les compétences de Claude, ou joins SKILL.md avec « utilise cette compétence ».</div>
+      <div class="step"><b>3.</b> Demande : « teste cette règle sur 10 ans, frais inclus, et compare à l'achat-conservation ».</div>
+    </div>
+  </section>
+
+  <footer>
+    Quant Trader · Raizen Tmk, Pirae, Tahiti · Le trading comporte un risque de perte totale du capital. Aucune recommandation d'investissement.
+  </footer>
+
+</div>
+</body>
+</html>
